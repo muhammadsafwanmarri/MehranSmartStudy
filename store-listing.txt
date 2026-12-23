@@ -1,41 +1,26 @@
 APP NAME
 Mehran Smart Study
 
-SHORT DESCRIPTION (under 80 characters)
-Offline study app: quizzes, flashcards, tests, notes and daily practice.
+SHORT DESCRIPTION
+Offline study app: quizzes, flashcards, tests, notes and tasks.
 
 FULL DESCRIPTION
-Mehran Smart Study helps students learn with their own material. Everything works offline, with no account and no ads.
+Mehran Smart Study helps students learn with their own material. It works offline, with no account and no ads.
 
-Make and practise
-- Create quizzes and flashcards, or paste many at once
-- Flashcards come back at the right time: hard cards repeat today, good cards return tomorrow
-- Mind maps and a mistakes list to practise again
-
-Test yourself
-- Keep your own questions in a question bank (MCQ, true/false, fill in the blanks, short and long)
-- Make a test by choosing the question types and number, with a timer
-- Save results, share result cards, and export test papers as PDF
-
-Study every day
-- Notes with headings, tables, checklists and photos
-- Tasks and reminders
-- Reading improver with lessons for different classes and a speed check
-- Writing improver with many topics, a timer and self-marking
-- Daily reading and writing challenge with a streak
-- Progress page and backup file
+- Make quizzes and flashcards, or paste many at once
+- Rate flashcards Again, Hard, Good or Easy and let the app schedule reviews
+- Keep a question bank: MCQ, true/false, fill in the blanks, short and long questions
+- Build tests by choosing the question types and number, with a timer and quick 25, 50 or 100 MCQ tests
+- Download test papers, answer keys and results as PDF
+- Save and share result cards
+- Practise your mistakes again as a quiz or flashcards
+- Notes with headings, tables, checklists, highlights and photos
+- Tasks, focus timer and reminders
+- Share question banks, quiz packs and tests, and keep a backup file
+- Dark mode and adjustable text size
 
 Your data stays on your device. No account. No ads. No tracking.
-
 Made by Muhammad Safwan Khan Marri.
 
-CATEGORY: Education        CONTENT: Everyone        PRICE: Free
-PRIVACY POLICY URL: https://muhammadsafwanmarri.github.io/msafwan/mehran-smart-study/privacy.html
-WEBSITE: https://muhammadsafwanmarri.github.io/msafwan
-
-SCREENSHOT IDEAS
-1 Home  2 Question bank and test maker  3 Flashcards  4 Result card  5 Reading and writing improver
-
-UPLOAD GUIDE
-Create a folder named mehran-smart-study on your GitHub Pages site and upload index.html, privacy.html and terms.html. The privacy policy link will then be:
-https://muhammadsafwanmarri.github.io/msafwan/mehran-smart-study/privacy.html
+CATEGORY: Education   PRICE: Free
+PRIVACY POLICY URL: https://muhammadsafwanmarri.github.io/MehranSmartStudy/privacy.html
