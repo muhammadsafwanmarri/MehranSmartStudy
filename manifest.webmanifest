@@ -1,0 +1,34 @@
+{
+ "name": "Mehran Smart Study",
+ "short_name": "Mehran Study",
+ "start_url": "app.html",
+ "display": "standalone",
+ "background_color": "#f3f5fa",
+ "theme_color": "#1d2b6b",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "id": "app.html",
+ "scope": "./",
+ "lang": "en",
+ "orientation": "portrait",
+ "categories": [
+  "education"
+ ],
+ "description": "Offline study app for students: quizzes, flashcards, tests, question bank, notes and tasks."
+}
